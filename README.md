@@ -8,6 +8,7 @@ Automatically generated list of literature summaries.
 
 - [Zoliflodacin vs ceftriaxone azithromycin phase 3](2026-luckey-zoliflodacin-vs-ceftriaxone-azithromycin-phase-3.md)
 - [Zoliflodacin phase 3 microbiological failures](2026-unemo-zoliflodacin-phase-3-microbiological-failures.md)
+- [Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning](2026-lin-uncovering-remote-antibiotic-resistance-genes-from-metagenomics-with-geometric-deep-learning.md)
 - [Topology and evolution of global transcriptional regulatory networks](2026-lu-topology-and-evolution-of-global-transcriptional-regulatory-networks.md)
 - [The MicrobeAtlas database: Global trends and insights into Earth's microbial ecosystems](2026-Matias-Rodrigues-MicrobeAtlas.md)
 - [The immunometabolic topography of cellular organization and bacterial control in tuberculosis granulomas](2026-mccaffrey-the-immunometabolic-topography-of-cellular-organization-and-bacterial-control-in-tuberculosis-granulomas.md)
@@ -332,6 +333,10 @@ Automatically generated list of literature summaries.
 ### antimicrobial resistance (AMR)
 
 - [Amr gnn genomic antimicrobial resistance prediction](2026-nguyen-amr-gnn-genomic-antimicrobial-resistance-prediction.md) (2026)
+
+### Antimicrobial resistance surveillance
+
+- [Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning](2026-lin-uncovering-remote-antibiotic-resistance-genes-from-metagenomics-with-geometric-deep-learning.md) (2026)
 
 ### antimicrobial stewardship
 
@@ -1416,6 +1421,10 @@ Automatically generated list of literature summaries.
 
 - [Prediction of antimicrobial mic from bacterial genomes using pgse](2026-gerada-prediction-of-antimicrobial-mic-from-bacterial-genomes-using-pgse.md) (2026)
 
+### Knowledge distillation
+
+- [Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning](2026-lin-uncovering-remote-antibiotic-resistance-genes-from-metagenomics-with-geometric-deep-learning.md) (2026)
+
 ### Knowledge graph
 
 - [MTB-ImmunogenKG: An LLM-assisted knowledge graph for antigen selection in tuberculosis vaccine research](2026-peng-mtb-immunogenkg-antigen-selection-tuberculosis-vaccine-research.md) (2026)
@@ -1575,8 +1584,9 @@ Automatically generated list of literature summaries.
 
 - [Microgenomer Transferable Microbial Genome Representations Enabling Multi Scale Genomic Understanding And Ecophysiological Trait Prediction](2025-Kang-Microgenomer-Transferable-Microbial-Genome-Representations-Enabling-Multi-Scale-Genomic-Understanding-And-Ecophysiological-Trait-Prediction.md) (2025)
 
-### metagenomics
+### Metagenomics
 
+- [Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning](2026-lin-uncovering-remote-antibiotic-resistance-genes-from-metagenomics-with-geometric-deep-learning.md) (2026)
 - [Gwas intestinal molecular environment human gut microbiota variation](2026-dekkers-gwas-intestinal-molecular-environment-human-gut-microbiota-variation.md) (2026)
 - [Genome contamination may lead to an overestimation of horizontal gene transfer inferences](2026-Nature Communications-Genome contamination may lead to an overestimation of horizontal gene transfer inferences.md) (2026)
 - [Logan planetary scale genome assembly surveys lifes diversity](2025-chikhi-logan-planetary-scale-genome-assembly-surveys-lifes-diversity.md) (2025)
@@ -2009,6 +2019,10 @@ Automatically generated list of literature summaries.
 ### protein stability
 
 - [Aligning protein generative models to experimental fitness with proteindpo](2026-widatalla-aligning-protein-generative-models-to-experimental-fitness-with-proteindpo.md) (2026)
+
+### Protein structure
+
+- [Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning](2026-lin-uncovering-remote-antibiotic-resistance-genes-from-metagenomics-with-geometric-deep-learning.md) (2026)
 
 ### protein-ligand complexes
 
